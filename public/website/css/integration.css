@@ -1,0 +1,54 @@
+/* ==========================================================
+   SALEXO — styles added for the Laravel integration
+   (flash messages, plan picker on registration, server errors).
+   The original style.css is unchanged.
+   ========================================================== */
+.site-flash-wrap { position: fixed; top: 92px; left: 50%; transform: translateX(-50%); z-index: 1200; width: min(640px, calc(100% - 32px)); display: grid; gap: 10px; }
+.site-flash { display: flex; align-items: center; gap: 12px; padding: 14px 18px; border-radius: 16px; font-weight: 700; box-shadow: 0 18px 40px -18px rgba(10, 37, 87, .45); background: #fff; border: 1px solid var(--line, #e3ebf5); color: var(--navy, #0a2557); animation: siteFlashIn .45s cubic-bezier(.2, .8, .2, 1); }
+.site-flash > span { flex: none; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; color: #fff; font-weight: 800; }
+.site-flash.ok > span { background: #17a673; }
+.site-flash.err > span { background: #e04a5f; }
+.site-flash.err { border-color: #ffd1d8; }
+.site-flash button { margin-left: auto; border: 0; background: transparent; color: #7a8aa6; font-size: 1rem; cursor: pointer; }
+@keyframes siteFlashIn { from { opacity: 0; transform: translateY(-12px); } to { opacity: 1; transform: none; } }
+
+/* server-side validation message under a field */
+.field .err.server { display: block; }
+.field select + label { pointer-events: none; }
+
+/* plan picker on the registration page */
+.plan-pick { display: grid; gap: 10px; margin-bottom: 18px; }
+.plan-pick-title { font-weight: 800; color: var(--navy, #0a2557); margin: 4px 0 10px; font-size: .95rem; }
+.plan-pick label { position: relative; display: flex; align-items: center; gap: 14px; padding: 14px 16px; border-radius: 16px; border: 1.5px solid var(--line, #e3ebf5); background: #fff; cursor: pointer; transition: border-color .2s, box-shadow .2s, background .2s; }
+.plan-pick label:hover { border-color: var(--sky, #6aa9d2); }
+.plan-pick input { position: absolute; opacity: 0; pointer-events: none; }
+.plan-pick .dot { flex: none; width: 20px; height: 20px; border-radius: 50%; border: 2px solid #b9c8dc; display: grid; place-items: center; transition: border-color .2s; }
+.plan-pick .dot::after { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--navy, #0a2557); transform: scale(0); transition: transform .2s; }
+.plan-pick input:checked + .dot { border-color: var(--navy, #0a2557); }
+.plan-pick input:checked + .dot::after { transform: scale(1); }
+.plan-pick label:has(input:checked) { border-color: var(--navy, #0a2557); background: var(--ice, #eef6fc); box-shadow: 0 10px 28px -18px rgba(10, 37, 87, .55); }
+.plan-pick input:focus-visible + .dot { outline: 3px solid var(--sky, #6aa9d2); outline-offset: 2px; }
+.plan-pick .pp-main { flex: 1; min-width: 0; }
+.plan-pick .pp-main b { display: block; color: var(--navy, #0a2557); }
+.plan-pick .pp-main small { color: var(--muted, #6b7a99); font-weight: 600; }
+.plan-pick .pp-price { text-align: right; font-weight: 800; color: var(--navy, #0a2557); white-space: nowrap; }
+.plan-pick .pp-price small { display: block; font-weight: 600; color: var(--muted, #6b7a99); font-size: .75rem; }
+.plan-pick .pp-badge { position: absolute; top: -9px; right: 14px; font-size: .68rem; font-weight: 800; letter-spacing: .06em; padding: 3px 8px; border-radius: 999px; background: #ffc93c; color: #5a3d00; }
+
+.terms-box { font-size: .9rem; }
+.terms-box small { display: block; color: var(--muted, #6b7a99); font-weight: 600; margin-top: 4px; }
+.auth-card .btn-trial.is-loading, .auth-card .btn-salexo.is-loading { opacity: .7; pointer-events: none; }
+
+/* OTP boxes on the email verification page */
+.otp-row { display: flex; gap: 10px; justify-content: space-between; margin: 10px 0 18px; }
+.otp-row input { width: 100%; max-width: 58px; aspect-ratio: 1; text-align: center; font-size: 1.5rem; font-weight: 800; border-radius: 14px; border: 1.5px solid var(--line, #e3ebf5); color: var(--navy, #0a2557); outline: 0; transition: border-color .2s, box-shadow .2s; }
+.otp-row input:focus { border-color: var(--navy, #0a2557); box-shadow: 0 0 0 4px var(--ice, #eef6fc); }
+
+/* legal page meta line */
+.legal-meta { display: flex; flex-wrap: wrap; gap: 10px 18px; margin-top: 18px; font-weight: 700; font-size: .88rem; color: rgba(255, 255, 255, .78); }
+.legal-meta b { color: #fff; }
+.empty-legal { padding: 60px 30px; text-align: center; }
+
+/* plans: features list (shown when the Super Admin adds features) */
+.plan .plan-feats.dynamic { display: grid; }
+.plan .plan-gst { font-size: .78rem; font-weight: 700; color: var(--muted, #6b7a99); margin-top: -6px; margin-bottom: 10px; }

@@ -1,0 +1,186 @@
+{
+  "blogs": [
+    {
+      "title": "Going paperless: a 30-day plan for dental clinics",
+      "slug": "paperless-clinic-guide",
+      "category": "Clinic Operations",
+      "description": "Move patient files, charts and invoices online without disrupting a single appointment. A week-by-week plan that actually works.",
+      "content": "<h2>Why most clinics stall</h2>\n<p>Going paperless usually fails for one reason: clinics try to digitise everything at once. The front desk gets overwhelmed, old habits creep back and the software ends up half-used.</p>\n<p>A staged plan keeps the clinic running normally while the new system quietly takes over.</p>\n<h2>Week 1–2: new patients and appointments</h2>\n<p>Register every new patient directly in the software and move your appointment book online. This alone removes most daily paperwork.</p>\n<p>Pick one team member as the 'champion' who helps others when they get stuck.</p>\n<blockquote>Don't digitise your past first. Digitise your tomorrow.</blockquote>\n<h2>Week 3–4: active patients and billing</h2>\n<p>Scan or import files for patients currently under treatment, then switch invoicing and receipts to digital. Archive old paper records gradually; there's no rush.</p>\n<p>With Salexo's 14-day free trial you can run this entire workflow before paying anything, and our team helps import your existing data for free.</p>\n<h2>Key takeaways</h2>\n<ul><li>Start with new patients first</li><li>Digitise active files before old archives</li><li>Train one 'champion' per shift</li><li>Use your free trial to test the workflow</li></ul>",
+      "author_name": "Dr. Ananya Iyer",
+      "author_designation": "Clinic Owner, Bengaluru",
+      "tags": "Paperless, Patient records, Setup",
+      "read_minutes": 6,
+      "published_at": "2026-11-18 10:00:00"
+    },
+    {
+      "title": "5 ways modern clinics cut no-shows in half",
+      "slug": "cut-no-shows",
+      "category": "Practice Growth",
+      "description": "Smart reminders, one-tap rescheduling and patient education: practical playbooks from Salexo partner clinics.",
+      "content": "<h2>The hidden cost of empty chairs</h2>\n<p>Every missed appointment is lost chair time you can't get back. Clinics that beat no-shows treat reminders as part of the patient experience, not an afterthought.</p>\n<h2>Remind well, not more</h2>\n<p>Remind patients on the channel they actually read (usually WhatsApp) 48 hours before and again on the morning of the visit. Automated reminders take this job off your front desk entirely.</p>\n<blockquote>If rescheduling is easier than ignoring, patients reschedule.</blockquote>\n<h2>Fill the gaps automatically</h2>\n<p>Let patients reschedule with one tap, and keep a waitlist so freed-up slots are offered to others instantly. Salexo does both automatically.</p>\n<h2>Key takeaways</h2>\n<ul><li>Remind on WhatsApp, not just SMS</li><li>Send reminders at 48h and on the day</li><li>Make rescheduling one tap</li><li>Keep a smart waitlist</li></ul>",
+      "author_name": "Salexo Growth Team",
+      "author_designation": "Clinic Success",
+      "tags": "No-shows, Reminders, Scheduling",
+      "read_minutes": 5,
+      "published_at": "2026-11-10 10:00:00"
+    },
+    {
+      "title": "Digital dental charting: why your team will never go back",
+      "slug": "digital-dental-charting",
+      "category": "Technology",
+      "description": "Interactive odontograms, treatment history at a glance and fewer clinical errors. What changes when charting goes digital.",
+      "content": "<h2>From scribbles to a living chart</h2>\n<p>Paper charts capture a moment. A digital odontogram shows every tooth's full history (fillings, root canals, crowns, X-rays) in one place, updated in real time.</p>\n<h2>Fewer errors, faster plans</h2>\n<p>Standardised notes mean any dentist in your clinic can pick up a case instantly. Treatment plans and estimates can be built straight from the chart.</p>\n<blockquote>When patients can see their own chart, they understand their treatment.</blockquote>\n<h2>A better patient conversation</h2>\n<p>Showing patients their chart on screen makes treatment plans easier to explain and easier to say yes to.</p>\n<h2>Key takeaways</h2>\n<ul><li>Tooth-level history in one click</li><li>Consistent notes across dentists</li><li>Faster treatment planning</li><li>Better patient explanations</li></ul>",
+      "author_name": "Dr. Karan Malhotra",
+      "author_designation": "Orthodontist, Hyderabad",
+      "tags": "Dental charting, Odontogram, Clinical workflow",
+      "read_minutes": 5,
+      "published_at": "2026-10-29 10:00:00"
+    },
+    {
+      "title": "Billing made simple: GST invoices, payments and dues in one place",
+      "slug": "gst-billing-dentists",
+      "category": "Clinic Operations",
+      "description": "Stop chasing pending payments in notebooks. How clinics use digital billing to get paid faster and close the day in minutes.",
+      "content": "<h2>Where money leaks</h2>\n<p>Unbilled procedures, forgotten balances and manual totals quietly cost clinics every month. Most of it is simply not being tracked.</p>\n<h2>Bill straight from the treatment</h2>\n<p>When billing is connected to the treatment plan, invoices create themselves. Partial payments and dues are tracked automatically and receipts go straight to the patient's phone.</p>\n<blockquote>The best invoice is the one you didn't have to type.</blockquote>\n<h2>Close the day in minutes</h2>\n<p>A single end-of-day report shows collections, pending dues and payment modes, so you can stop reconciling notebooks.</p>\n<h2>Key takeaways</h2>\n<ul><li>Generate invoices from treatments</li><li>Track partial payments & dues</li><li>Share receipts on WhatsApp</li><li>Close the day with one report</li></ul>",
+      "author_name": "Salexo Product Team",
+      "author_designation": "Billing & Payments",
+      "tags": "Billing, Invoices, Payments",
+      "read_minutes": 4,
+      "published_at": "2026-10-21 10:00:00"
+    },
+    {
+      "title": "Is your patient data safe? A security checklist for clinics",
+      "slug": "patient-data-security",
+      "category": "Data & Security",
+      "description": "Passwords on sticky notes and records on one old PC are a bigger risk than most clinics think. Here's a simple checklist.",
+      "content": "<h2>The single-computer problem</h2>\n<p>Many clinics still keep years of records on one desktop. One hardware failure, theft or virus and that history is gone.</p>\n<h2>Access by role, not by password sharing</h2>\n<p>Give each team member their own login with only the access they need: reception sees appointments, dentists see clinical notes, owners see finances.</p>\n<blockquote>Your patients trust you with their health. Their data deserves the same care.</blockquote>\n<h2>Backups you never think about</h2>\n<p>Cloud software with encrypted, automatic backups means your data is safe even if every device in the clinic fails.</p>\n<h2>Key takeaways</h2>\n<ul><li>Use role-based access</li><li>Keep automatic cloud backups</li><li>Never share logins</li><li>Log who changed what</li></ul>",
+      "author_name": "Salexo Security Team",
+      "author_designation": "Data Protection",
+      "tags": "Security, Patient privacy, Backups",
+      "read_minutes": 5,
+      "published_at": "2026-10-12 10:00:00"
+    },
+    {
+      "title": "Turning happy patients into 5-star reviews",
+      "slug": "reviews-to-patients",
+      "category": "Practice Growth",
+      "description": "Ethical, simple systems to collect and respond to reviews, and why they matter more than ads.",
+      "content": "<h2>Reviews are your new front door</h2>\n<p>New patients read reviews before they ever call. A steady flow of recent, genuine feedback is one of a clinic's most valuable assets.</p>\n<h2>Ask at the right moment</h2>\n<p>Send a review request automatically after a completed visit. Never offer incentives; ask every patient, every time.</p>\n<blockquote>A calm reply to a critical review builds more trust than the review itself.</blockquote>\n<h2>Respond to everything</h2>\n<p>Thank happy patients and calmly address concerns. Future patients are watching how you respond.</p>\n<h2>Key takeaways</h2>\n<ul><li>Ask right after a great visit</li><li>Make it one tap</li><li>Never pay for reviews</li><li>Reply to every review</li></ul>",
+      "author_name": "Salexo Growth Team",
+      "author_designation": "Clinic Success",
+      "tags": "Reviews, Reputation, Marketing",
+      "read_minutes": 4,
+      "published_at": "2026-10-02 10:00:00"
+    },
+    {
+      "title": "The 6 numbers every clinic owner should check weekly",
+      "slug": "clinic-reports-kpis",
+      "category": "Practice Growth",
+      "description": "Revenue per chair, new patients, treatment acceptance and more. The simple dashboard that tells you how your clinic is really doing.",
+      "content": "<h2>Gut feel isn't a strategy</h2>\n<p>Most clinic owners know roughly how busy they are, but not which treatments drive revenue or where patients drop off.</p>\n<h2>The six that matter</h2>\n<p>Track new patients, treatment acceptance, chair utilisation, average bill value, collections versus billing, and no-show rate. Together they tell you almost everything.</p>\n<blockquote>What gets measured gets managed — and what gets automated gets measured.</blockquote>\n<h2>Let the software do the maths</h2>\n<p>With Salexo these numbers update automatically every day, so your weekly review takes five minutes instead of a weekend.</p>\n<h2>Key takeaways</h2>\n<ul><li>New patients per week</li><li>Treatment acceptance rate</li><li>Chair utilisation</li><li>Collections vs billing</li></ul>",
+      "author_name": "Dr. Ananya Iyer",
+      "author_designation": "Clinic Owner, Bengaluru",
+      "tags": "Reports, KPIs, Analytics",
+      "read_minutes": 6,
+      "published_at": "2026-09-24 10:00:00"
+    },
+    {
+      "title": "Never run out of composites again: smart inventory for clinics",
+      "slug": "inventory-dental-supplies",
+      "category": "Clinic Operations",
+      "description": "Low-stock alerts, expiry tracking and supplier orders, so your team stops counting boxes at closing time.",
+      "content": "<h2>The mid-procedure surprise</h2>\n<p>Running out of a material mid-day means rescheduled patients and rushed orders. It's almost always avoidable.</p>\n<h2>Stock that tracks itself</h2>\n<p>Link materials to procedures and stock reduces automatically as you treat patients. Low-stock and expiry alerts arrive before it becomes a problem.</p>\n<blockquote>Inventory should be a notification, not a chore.</blockquote>\n<h2>Order smarter</h2>\n<p>Usage history shows what you really consume each month, so you order the right amounts at the right time.</p>\n<h2>Key takeaways</h2>\n<ul><li>Set minimum stock levels</li><li>Track expiry dates</li><li>Link materials to procedures</li><li>Reorder in one click</li></ul>",
+      "author_name": "Salexo Product Team",
+      "author_designation": "Inventory",
+      "tags": "Inventory, Supplies, Operations",
+      "read_minutes": 4,
+      "published_at": "2026-09-15 10:00:00"
+    },
+    {
+      "title": "AI in the dental clinic: what it can (and can't) do",
+      "slug": "ai-in-dentistry",
+      "category": "Technology",
+      "description": "From smarter scheduling to X-ray assistance, a grounded look at where AI really helps dental teams today.",
+      "content": "<h2>Behind the front desk</h2>\n<p>The most practical AI today isn't in the chair. It's in the software, predicting busy hours, suggesting slots and sending reminders when patients are most likely to respond.</p>\n<h2>A second pair of eyes</h2>\n<p>Tools that highlight possible findings on X-rays can support the dentist, but the diagnosis always stays with the clinician.</p>\n<blockquote>Think of AI as a powerful assistant, not a replacement.</blockquote>\n<h2>Where to start</h2>\n<p>Start with automation that saves time every day: reminders, recall lists and reports. That's where clinics see the quickest wins.</p>\n<h2>Key takeaways</h2>\n<ul><li>AI is an assistant, not a dentist</li><li>Great for scheduling & reminders</li><li>Helpful second pair of eyes</li><li>Clinical judgement stays human</li></ul>",
+      "author_name": "Salexo Editorial",
+      "author_designation": "Product & Research",
+      "tags": "AI, Automation, Future of dentistry",
+      "read_minutes": 5,
+      "published_at": "2026-09-03 10:00:00"
+    }
+  ],
+  "testimonials": [
+    {
+      "customer_name": "Dr. Ananya Iyer",
+      "designation": "Smile Studio · Bengaluru",
+      "tag": "2 chairs",
+      "description": "We moved from paper files to Salexo during the free trial itself. Today appointments, charts and billing all live in one place, and my front desk finishes an hour earlier.",
+      "rating": 5,
+      "sort_order": 1
+    },
+    {
+      "customer_name": "Dr. Rahul Mehta",
+      "designation": "Mehta Dental Care · Mumbai",
+      "tag": "3 branches",
+      "description": "Managing three branches used to mean three registers and endless calls. Now I see every clinic's schedule and collections on one dashboard.",
+      "rating": 5,
+      "sort_order": 2
+    },
+    {
+      "customer_name": "Dr. Priya Sharma",
+      "designation": "Aligned Orthodontics · Pune",
+      "tag": "Orthodontics",
+      "description": "The tooth charting and treatment plans are brilliant. Patients finally understand their aligner journey when I show it on screen.",
+      "rating": 5,
+      "sort_order": 3
+    },
+    {
+      "customer_name": "Dr. Arjun Nair",
+      "designation": "Coastal Dental · Kochi",
+      "tag": "No-shows ↓",
+      "description": "Automatic WhatsApp reminders cut our no-shows dramatically within the first month. That alone paid for the software.",
+      "rating": 5,
+      "sort_order": 4
+    },
+    {
+      "customer_name": "Dr. Sneha Kapoor",
+      "designation": "Little Teeth Kids Clinic · Delhi",
+      "tag": "Paediatric",
+      "description": "Setup was shockingly easy. The Salexo team imported all our patient data for free and trained my staff in a single afternoon.",
+      "rating": 5,
+      "sort_order": 5
+    },
+    {
+      "customer_name": "Dr. Vikram Singh",
+      "designation": "Singh Dental Hospital · Chandigarh",
+      "tag": "5 dentists",
+      "description": "Role-based access means each dentist and receptionist sees exactly what they need. Billing mistakes have basically disappeared.",
+      "rating": 5,
+      "sort_order": 6
+    },
+    {
+      "customer_name": "Dr. Meera Joshi",
+      "designation": "Pearl Dental · Jaipur",
+      "tag": "Billing",
+      "description": "GST invoices, partial payments and pending dues are finally under control. The daily collection report is the first thing I check every evening.",
+      "rating": 5,
+      "sort_order": 7
+    },
+    {
+      "customer_name": "Dr. Fatima Sheikh",
+      "designation": "Smile Lounge · Lucknow",
+      "tag": "Solo practice",
+      "description": "I'm a solo dentist and thought software would be overkill. The 14-day trial proved me wrong. I now run my whole practice from my phone.",
+      "rating": 5,
+      "sort_order": 8
+    }
+  ],
+  "terms": {
+    "content": "<h2>Acceptance of terms</h2><p>By accessing or using the Salexo website, mobile apps or services (together, the “Platform”), you agree to these Terms &amp; Conditions. If you do not agree, please do not use the Platform.</p>\n<h2>About our service</h2><p>Salexo is cloud-based practice management software for dental clinics. It helps clinics manage patient records, appointments, dental charts, billing, inventory, reports and patient communication. Salexo does not itself provide medical or dental treatment.</p>\n<h2>Clinic accounts</h2><p>You must provide accurate information when creating an account and keep login credentials secure. The account owner is responsible for all activity by users they add, and for ensuring every dentist holds a valid registration with the relevant dental council.</p>\n<h2>14-day free trial</h2><p>New clinics may use Salexo free for 14 days with access to all features. No payment details are required to start. At the end of the trial you may choose a paid plan; if you do not, your account is paused and no charges are made. You may export your data at any time.</p>\n<h2>Your clinic data</h2><p>Your clinic owns all patient and business data entered into Salexo. You are responsible for obtaining any patient consent required by law. We process this data only to provide the service.</p>\n<h2>No medical advice</h2><p>Content on the Platform, including blog articles, is for general information only and is not a substitute for professional diagnosis or treatment. Always consult a qualified dentist about your specific condition. In an emergency, contact local emergency services.</p>\n<h2>Fees &amp; payments</h2><p>After the free trial, subscription fees are as described in your chosen plan and are billed in advance. Payments are processed by our payment partners. Plans can be cancelled at any time; access continues until the end of the paid period.</p>\n<h2>Acceptable use</h2><ul>\n<li>Do not upload unlawful content or data you are not authorised to process.</li>\n<li>Do not misuse, copy or attempt to disrupt the Platform.</li>\n<li>Do not impersonate another person or professional.</li>\n</ul>\n<h2>Intellectual property</h2><p>The Salexo name, logo, design and content are owned by Salexo or its licensors and may not be used without written permission.</p>\n<h2>Limitation of liability</h2><p>To the extent permitted by law, Salexo is not liable for clinical decisions made using the software or for indirect or consequential losses arising from use of the Platform.</p>\n<h2>Changes &amp; contact</h2><p>We may update these terms from time to time; the latest version will always be available on this page. Questions? Email <a href=\"mailto:legal@salexo.com\">legal@salexo.com</a>.</p>",
+    "summary": "The rules for using Salexo, written to be as clear as possible."
+  },
+  "privacy": {
+    "content": "<p>At Salexo, we respect the privacy of every clinic that uses our software and every patient whose information is stored in it. This policy explains what we collect, why we collect it and how we keep it safe.</p>\n<h2>Information we collect</h2>\n<p>We collect only what we need to provide and improve our dental practice management software.</p>\n<ul>\n  <li><strong>Clinic account details:</strong> clinic name, owner and staff names, email addresses and phone numbers.</li>\n  <li><strong>Patient data your clinic enters:</strong> records, appointments, dental charts and invoices. Your clinic controls this data; we process it on your behalf.</li>\n  <li><strong>Billing details</strong> for paid plans after your free trial.</li>\n  <li><strong>Usage data:</strong> device, browser and how the software is used, to keep it fast and reliable.</li>\n</ul>\n<h2>How we use information</h2>\n<p>We use information to run your 14-day free trial and subscription, send appointment reminders on your clinic's behalf, provide support, keep the service secure and, with your consent, share product updates.</p>\n<h2>Who we share it with</h2>\n<p>We never sell data. We work with a small number of trusted service providers under strict confidentiality agreements, only to run the service:</p>\n<table>\n  <thead><tr><th>Provider type</th><th>Purpose</th></tr></thead>\n  <tbody>\n    <tr><td>Cloud hosting</td><td>Secure storage and backups</td></tr>\n    <tr><td>Messaging partners</td><td>WhatsApp, SMS and email reminders</td></tr>\n    <tr><td>Payment gateway</td><td>Processing subscription payments</td></tr>\n  </tbody>\n</table>\n<h2>How we protect your data</h2>\n<p>Data is encrypted in transit and at rest, access is role-based and restricted on a need-to-know basis, and automatic backups run every day.</p>\n<blockquote>Your clinic always owns its data. You can export everything at any time, even during the free trial.</blockquote>\n<h2>Your rights</h2>\n<ol>\n  <li>Access and download your data.</li>\n  <li>Correct inaccurate information.</li>\n  <li>Request deletion of your account and data.</li>\n  <li>Withdraw consent for marketing at any time.</li>\n</ol>\n<h2>Data retention</h2>\n<p>We keep data only for as long as needed to provide the service or as required by law. If you don't continue after your free trial, your account is paused and you can request full deletion at any time.</p>\n<h2 id=\"cookies\">Cookie policy</h2>\n<p>We use essential cookies to keep you signed in and optional analytics cookies to understand how the website is used. You can manage cookies in your browser settings.</p>\n<h2>Contact us</h2>\n<p>For any privacy question or request, write to <a href=\"mailto:privacy@salexo.com\">privacy@salexo.com</a>.</p>",
+    "summary": "Your clinic's data is precious. Here's exactly how we collect, use and protect it."
+  }
+}
